@@ -14,11 +14,11 @@ x install atop
 
 ## Code insight
 
-Total: **38,643** lines of code across **82** files in the top 5 languages.
+Total: **38,645** lines of code across **82** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 31,361 | 7,511 | 7,306 | 28 |
+| C | 31,363 | 7,516 | 7,306 | 28 |
 | CHeader | 7,038 | 1,086 | 1,325 | 49 |
 | Makefile | 179 | 21 | 26 | 1 |
 | Sh | 65 | 15 | 15 | 3 |
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.13.0` (2026-07-19)
-- **Last commit**: 2026-11-20
+- **Last commit**: 2026-11-28
 - **Assets in release**: 1
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 131 · **Open PRs**: 32 · **Closed issues**: 169 · **Open issues**: 30 · **Commits**: 952
+- **Releases**: 6 · **Merged PRs**: 131 · **Open PRs**: 32 · **Closed issues**: 170 · **Open issues**: 29 · **Commits**: 953
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 1 | 1 | 1 | 3 |
-| last60d | 2026-09-29 | 0 | 0 | 2 | 2 | 1 | 6 |
-| 90d | 2026-08-30 | 0 | 1 | 2 | 2 | 1 | 13 |
-| last180d | 2026-06-01 | 1 | 13 | 12 | 7 | 1 | 34 |
-| 360d | 2025-12-03 | 1 | 21 | 18 | 14 | 2 | 75 |
-| last720d | 2024-12-08 | 4 | 28 | 19 | 34 | 5 | 151 |
+| 30d | 2026-10-30 | 0 | 0 | 1 | 2 | 0 | 2 |
+| last60d | 2026-09-30 | 0 | 0 | 1 | 3 | 0 | 7 |
+| 90d | 2026-08-31 | 0 | 1 | 2 | 3 | 0 | 13 |
+| last180d | 2026-06-02 | 1 | 13 | 12 | 8 | 0 | 35 |
+| 360d | 2025-12-04 | 1 | 21 | 18 | 15 | 1 | 73 |
+| last720d | 2024-12-09 | 4 | 28 | 19 | 35 | 4 | 152 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for atop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:59:09Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:33:43Z._
