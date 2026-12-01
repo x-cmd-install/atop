@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 1 | 2 | 0 | 2 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 3 | 0 | 7 |
-| 90d | 2026-09-01 | 0 | 1 | 2 | 3 | 0 | 13 |
-| last180d | 2026-06-03 | 1 | 13 | 12 | 8 | 0 | 35 |
-| 360d | 2025-12-05 | 1 | 21 | 18 | 15 | 1 | 73 |
-| last720d | 2024-12-10 | 4 | 28 | 19 | 35 | 4 | 152 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 2 | 0 | 2 |
+| last60d | 2026-10-02 | 0 | 0 | 1 | 3 | 0 | 7 |
+| 90d | 2026-09-02 | 0 | 1 | 2 | 3 | 0 | 13 |
+| last180d | 2026-06-04 | 1 | 13 | 12 | 8 | 0 | 35 |
+| 360d | 2025-12-06 | 1 | 21 | 18 | 14 | 1 | 73 |
+| last720d | 2024-12-11 | 4 | 28 | 19 | 35 | 4 | 152 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for atop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:48:22Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:13:21Z._
