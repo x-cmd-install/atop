@@ -1,124 +1,3 @@
-- repo: raspbian_testing
-  subrepo: main
-  srcname: atop
-  binnames:
-    - atop
-  visiblename: atop
-  version: 2.13.0
-  origversion: 2.13.0-1
-  status: newest
-  maintainers:
-    - atop@packages.debian.org
-    - mh+debian-packages@zugschlus.de
-  categories:
-    - admin
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: atop
-  binname: atop
-  visiblename: atop
-  version: 2.13.0
-  origversion: 2.13.0-1
-  status: newest
-  summary: A system and process level monitor
-  licenses:
-    - GPL-2.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: atop
-  binname: atop
-  visiblename: atop
-  version: 2.13.0
-  origversion: 2.13.0-1
-  status: newest
-  summary: A system and process level monitor
-  licenses:
-    - GPL-2.0-or-later
-- repo: slackbuilds
-  srcname: system/atop
-  visiblename: system/atop
-  version: 2.13.0
-  origversion: null
-  status: newest
-  maintainers:
-    - willysr@slackbuilds.org
-  categories:
-    - system
-- repo: kali_rolling
-  subrepo: main
-  srcname: atop
-  binnames:
-    - atop
-  visiblename: atop
-  version: 2.13.0
-  origversion: 2.13.0-1
-  status: newest
-  maintainers:
-    - atop@packages.debian.org
-    - mh+debian-packages@zugschlus.de
-  categories:
-    - admin
-- repo: ptxdist
-  srcname: atop
-  visiblename: atop
-  version: 2.12.1
-  origversion: null
-  status: outdated
-  licenses:
-    - GPL-2.0-or-later
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: atop
-  binnames:
-    - atop
-  visiblename: atop
-  version: 2.4.0
-  origversion: 2.4.0-3
-  status: outdated
-  maintainers:
-    - atop@packages.debian.org
-    - mh+debian-packages@zugschlus.de
-  categories:
-    - admin
-- repo: alpine_3_17
-  subrepo: main
-  srcname: atop
-  binname: atop
-  visiblename: atop
-  version: 2.7.1
-  origversion: 2.7.1-r1
-  status: outdated
-  summary: Resource-specific view of processes
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: main
-  srcname: atop
-  binname: atop-doc
-  visiblename: atop-doc
-  version: 2.7.1
-  origversion: 2.7.1-r1
-  status: outdated
-  summary: Resource-specific view of processes (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: main
-  srcname: atop
-  binname: atop-openrc
-  visiblename: atop-openrc
-  version: 2.7.1
-  origversion: 2.7.1-r1
-  status: outdated
-  summary: Resource-specific view of processes (OpenRC init scripts)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
 - repo: alpine_3_18
   subrepo: main
   srcname: atop
@@ -145,20 +24,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: atop
-  binnames:
-    - atop
-  visiblename: atop
-  version: 2.6.0
-  origversion: 2.6.0-2
-  status: outdated
-  maintainers:
-    - atop@packages.debian.org
-    - mh+debian-packages@zugschlus.de
-  categories:
-    - admin
 - repo: alpine_3_18
   subrepo: main
   srcname: atop
@@ -406,7 +271,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: alpine_edge
+- repo: alpine_3_25
   subrepo: main
   srcname: atop
   binname: atop
@@ -419,7 +284,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: alpine_edge
+- repo: alpine_3_25
   subrepo: main
   srcname: atop
   binname: atop-doc
@@ -432,7 +297,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: alpine_edge
+- repo: alpine_3_25
   subrepo: main
   srcname: atop
   binname: atop-openrc
@@ -445,34 +310,59 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: pureos_landing
-  subrepo: landing/main
+- repo: alpine_edge
+  subrepo: main
   srcname: atop
-  binnames:
-    - atop
+  binname: atop
   visiblename: atop
-  version: 2.11.1
-  origversion: 2.11.1-3
-  status: outdated
+  version: 2.13.0
+  origversion: 2.13.0-r0
+  status: newest
+  summary: Resource-specific view of processes
   maintainers:
-    - atop@packages.debian.org
-    - mh+debian-packages@zugschlus.de
-  categories:
-    - admin
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: atop
+  binname: atop-doc
+  visiblename: atop-doc
+  version: 2.13.0
+  origversion: 2.13.0-r0
+  status: newest
+  summary: Resource-specific view of processes (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: atop
+  binname: atop-openrc
+  visiblename: atop-openrc
+  version: 2.13.0
+  origversion: 2.13.0-r0
+  status: newest
+  summary: Resource-specific view of processes (OpenRC init scripts)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
 - repo: alt_p11
   srcname: atop
   binnames:
     - atop
     - atop-debuginfo
   visiblename: atop
-  version: 2.11.1
-  origversion: 2.11.1-alt1.1
-  status: outdated
+  version: 2.13.0
+  origversion: 2.13.0-alt1
+  status: newest
   summary: AT Computing's System & Process Monitor
   maintainers:
-    - lvol@altlinux.org
+    - ulysses@altlinux.org
   licenses:
-    - GPLv2+
+    - GPL-2.0-or-later
   categories:
     - Monitoring
 - repo: altsisyphus
@@ -557,20 +447,6 @@
   licenses:
     - GPL-2
 - repo: debian_11
-  subrepo: bullseye-security/main
-  srcname: atop
-  binnames:
-    - atop
-  visiblename: atop
-  version: 2.6.0
-  origversion: 2.6.0-2+deb11u1
-  status: outdated
-  maintainers:
-    - atop@packages.debian.org
-    - mh+debian-packages@zugschlus.de
-  categories:
-    - admin
-- repo: debian_11
   subrepo: bullseye/main
   srcname: atop
   binnames:
@@ -578,6 +454,20 @@
   visiblename: atop
   version: 2.6.0
   origversion: 2.6.0-2
+  status: outdated
+  maintainers:
+    - atop@packages.debian.org
+    - mh+debian-packages@zugschlus.de
+  categories:
+    - admin
+- repo: debian_11
+  subrepo: bullseye-security/main
+  srcname: atop
+  binnames:
+    - atop
+  visiblename: atop
+  version: 2.6.0
+  origversion: 2.6.0-2+deb11u1
   status: outdated
   maintainers:
     - atop@packages.debian.org
@@ -635,20 +525,6 @@
   version: 2.13.0
   origversion: 2.13.0-1
   status: newest
-  maintainers:
-    - atop@packages.debian.org
-    - mh+debian-packages@zugschlus.de
-  categories:
-    - admin
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: atop
-  binnames:
-    - atop
-  visiblename: atop
-  version: 2.8.1
-  origversion: 2.8.1-1+deb12u1
-  status: outdated
   maintainers:
     - atop@packages.debian.org
     - mh+debian-packages@zugschlus.de
@@ -774,38 +650,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - sys-process
-- repo: fedora_39
-  subrepo: release
-  srcname: atop
-  binnames:
-    - atop
-    - atop-debuginfo
-    - atop-debugsource
-  visiblename: atop
-  version: 2.9.0
-  origversion: 2.9.0-2.fc39
-  status: legacy
-  summary: An advanced interactive monitor to view the load on system and process level
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: atop
-  binnames:
-    - atop
-    - atop-debuginfo
-    - atop-debugsource
-  visiblename: atop
-  version: 2.10.0
-  origversion: 2.10.0-1.fc39
-  status: outdated
-  summary: An advanced interactive monitor to view the load on system and process level
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: atop
@@ -838,20 +682,20 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: fedora_41
-  subrepo: updates
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: atop
   binnames:
     - atop
   visiblename: atop
-  version: 2.12.1
-  origversion: 2.12.1-1.fc41
+  version: 2.6.0
+  origversion: 2.6.0-2
   status: outdated
-  summary: An advanced interactive monitor to view the load on system and process level
-  licenses:
-    - GPL-2.0-or-later
+  maintainers:
+    - atop@packages.debian.org
+    - mh+debian-packages@zugschlus.de
   categories:
-    - Unspecified
+    - admin
 - repo: fedora_41
   subrepo: release
   srcname: atop
@@ -861,6 +705,20 @@
   version: 2.11.0
   origversion: 2.11.0-1.fc41
   status: legacy
+  summary: An advanced interactive monitor to view the load on system and process level
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: atop
+  binnames:
+    - atop
+  visiblename: atop
+  version: 2.12.1
+  origversion: 2.12.1-1.fc41
+  status: outdated
   summary: An advanced interactive monitor to view the load on system and process level
   licenses:
     - GPL-2.0-or-later
@@ -909,20 +767,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: release
-  srcname: atop
-  binnames:
-    - atop
-  visiblename: atop
-  version: 2.12.1
-  origversion: 2.12.1-3.fc44
-  status: legacy
-  summary: An advanced interactive monitor to view the load on system and process level
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: updates
   srcname: atop
   binnames:
@@ -931,6 +775,20 @@
   version: 2.13.0
   origversion: 2.13.0-1.fc44
   status: newest
+  summary: An advanced interactive monitor to view the load on system and process level
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: release
+  srcname: atop
+  binnames:
+    - atop
+  visiblename: atop
+  version: 2.12.1
+  origversion: 2.12.1-3.fc44
+  status: legacy
   summary: An advanced interactive monitor to view the load on system and process level
   licenses:
     - GPL-2.0-or-later
@@ -1012,6 +870,20 @@
   origversion: null
   status: rolling
   summary: Advanced system and process monitor for Linux using process events
+- repo: kali_rolling
+  subrepo: main
+  srcname: atop
+  binnames:
+    - atop
+  visiblename: atop
+  version: 2.13.0
+  origversion: 2.13.0-1
+  status: newest
+  maintainers:
+    - atop@packages.debian.org
+    - mh+debian-packages@zugschlus.de
+  categories:
+    - admin
 - repo: liguros_stable
   srcname: sys-process/atop
   visiblename: sys-process/atop
@@ -1116,6 +988,28 @@
   summary: A system and process level monitor
   licenses:
     - GPL-2.0-or-later
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: atop
+  binname: atop
+  visiblename: atop
+  version: 2.13.0
+  origversion: 2.13.0-1
+  status: newest
+  summary: A system and process level monitor
+  licenses:
+    - GPL-2.0-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: atop
+  binname: atop
+  visiblename: atop
+  version: 2.13.0
+  origversion: 2.13.0-1
+  status: newest
+  summary: A system and process level monitor
+  licenses:
+    - GPL-2.0-or-later
 - repo: nix_stable_24_05
   srcname: atop
   visiblename: atop
@@ -1166,6 +1060,17 @@
   version: 2.12.1
   origversion: null
   status: outdated
+  summary: Console system performance monitor
+  maintainers:
+    - 7c6f434c@mail.ru
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: atop
+  visiblename: atop
+  version: 2.13.0
+  origversion: null
+  status: newest
   summary: Console system performance monitor
   maintainers:
     - 7c6f434c@mail.ru
@@ -1276,7 +1181,7 @@
     - atop-daemon
   visiblename: atop
   version: 2.13.0
-  origversion: 2.13.0-2.1
+  origversion: 2.13.0-2.2
   status: newest
   summary: Monitor for System Resources and Process Activity
   licenses:
@@ -1316,17 +1221,6 @@
   summary: CPU, memory, volume, net & task monitor
   categories:
     - utility/misc
-- repo: parabola
-  subrepo: extra
-  srcname: atop
-  binname: atop
-  visiblename: atop
-  version: 2.13.0
-  origversion: 2.13.0-1
-  status: newest
-  summary: A system and process level monitor
-  licenses:
-    - GPL-2.0-or-later
 - repo: pardus_21
   subrepo: updates/main
   srcname: atop
@@ -1356,7 +1250,7 @@
   categories:
     - admin
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: atop
   binnames:
     - atop
@@ -1370,7 +1264,7 @@
   categories:
     - admin
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: atop
   binnames:
     - atop
@@ -1398,6 +1292,42 @@
   version: 2.13.0
   origversion: 2.13.0-1
   status: newest
+- repo: ptxdist
+  srcname: atop
+  visiblename: atop
+  version: 2.12.1
+  origversion: null
+  status: outdated
+  licenses:
+    - GPL-2.0-or-later
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: atop
+  binnames:
+    - atop
+  visiblename: atop
+  version: 2.11.1
+  origversion: 2.11.1-3
+  status: outdated
+  maintainers:
+    - atop@packages.debian.org
+    - mh+debian-packages@zugschlus.de
+  categories:
+    - admin
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: atop
+  binnames:
+    - atop
+  visiblename: atop
+  version: 2.8.1
+  origversion: 2.8.1-1+deb12u1
+  status: outdated
+  maintainers:
+    - atop@packages.debian.org
+    - mh+debian-packages@zugschlus.de
+  categories:
+    - admin
 - repo: raspbian_stable
   subrepo: main
   srcname: atop
@@ -1407,6 +1337,20 @@
   version: 2.11.1
   origversion: 2.11.1-3
   status: outdated
+  maintainers:
+    - atop@packages.debian.org
+    - mh+debian-packages@zugschlus.de
+  categories:
+    - admin
+- repo: raspbian_testing
+  subrepo: main
+  srcname: atop
+  binnames:
+    - atop
+  visiblename: atop
+  version: 2.13.0
+  origversion: 2.13.0-1
+  status: newest
   maintainers:
     - atop@packages.debian.org
     - mh+debian-packages@zugschlus.de
@@ -1448,6 +1392,16 @@
     - GPLv2+
   categories:
     - Monitoring
+- repo: slackbuilds
+  srcname: system/atop
+  visiblename: system/atop
+  version: 2.13.0
+  origversion: null
+  status: newest
+  maintainers:
+    - willysr@slackbuilds.org
+  categories:
+    - system
 - repo: spack
   srcname: atop
   visiblename: atop
