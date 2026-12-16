@@ -47,7 +47,7 @@ x install atop
 
 ## 流行度
 
-- **Star**: 1,096 · **Fork**: 132 · **开放 issue**: 199 · **贡献者**: 35
+- **Star**: 1,097 · **Fork**: 132 · **开放 issue**: 199 · **贡献者**: 35
 
 ## 累计统计
 
@@ -57,18 +57,37 @@ x install atop
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 2 | 0 | 2 |
-| last60d | 2026-10-16 | 0 | 0 | 1 | 2 | 0 | 4 |
-| 90d | 2026-09-16 | 0 | 0 | 2 | 3 | 0 | 10 |
-| last180d | 2026-06-18 | 1 | 13 | 12 | 7 | 0 | 35 |
-| 360d | 2025-12-20 | 1 | 21 | 18 | 13 | 1 | 70 |
-| last720d | 2024-12-25 | 4 | 28 | 19 | 34 | 4 | 152 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 1 | 0 | 2 |
+| last60d | 2026-10-17 | 0 | 0 | 1 | 2 | 0 | 4 |
+| 90d | 2026-09-17 | 0 | 0 | 2 | 3 | 0 | 10 |
+| last180d | 2026-06-19 | 1 | 13 | 5 | 7 | 0 | 35 |
+| 360d | 2025-12-21 | 1 | 21 | 18 | 13 | 1 | 70 |
+| last720d | 2024-12-26 | 4 | 27 | 19 | 34 | 4 | 152 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [atop-2.13.0.tar.gz](https://github.com/Atoptool/atop/releases/download/v2.13.0/atop-2.13.0.tar.gz) | 346.3 KiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/atop) 上共有 **126** 个发行版报告此项目。**41** 个 ✅ 已是最新上游版本，**75** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.13.0` | ✅ latest |
+| Debian 14 | `2.13.0` | ✅ latest |
+| Debian 13 | `2.11.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.12.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.10.0` | ⚠️ outdated |
+| Arch | `2.13.0` | ✅ latest |
+| Homebrew | `2.13.0` | ✅ latest |
+| Fedora rawhide | `2.13.0` | ✅ latest |
+| Nix unstable | `2.13.0` | ✅ latest |
+| Void | `2.13.0` | ✅ latest |
+| Alpine edge | `2.13.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.13.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -79,4 +98,4 @@ atop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T19:52:47Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T14:28:24Z._
