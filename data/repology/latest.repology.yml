@@ -1,3 +1,17 @@
+- repo: pld
+  srcname: atop
+  visiblename: atop
+  version: 2.13.0
+  origversion: 2.13.0-1
+  status: newest
+- repo: ptxdist
+  srcname: atop
+  visiblename: atop
+  version: 2.12.1
+  origversion: null
+  status: outdated
+  licenses:
+    - GPL-2.0-or-later
 - repo: alpine_3_18
   subrepo: main
   srcname: atop
@@ -682,20 +696,17 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: pureos_byzantium
-  subrepo: byzantium/main
+- repo: nix_stable_25_05
   srcname: atop
-  binnames:
-    - atop
   visiblename: atop
-  version: 2.6.0
-  origversion: 2.6.0-2
+  version: 2.11.1
+  origversion: null
   status: outdated
+  summary: Console system performance monitor
   maintainers:
-    - atop@packages.debian.org
-    - mh+debian-packages@zugschlus.de
-  categories:
-    - admin
+    - 7c6f434c@mail.ru
+  licenses:
+    - GPL-2.0-or-later
 - repo: fedora_41
   subrepo: release
   srcname: atop
@@ -725,20 +736,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: updates
-  srcname: atop
-  binnames:
-    - atop
-  visiblename: atop
-  version: 2.12.1
-  origversion: 2.12.1-1.fc42
-  status: outdated
-  summary: An advanced interactive monitor to view the load on system and process level
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: atop
   binnames:
@@ -747,6 +744,20 @@
   version: 2.11.0
   origversion: 2.11.0-2.fc42
   status: legacy
+  summary: An advanced interactive monitor to view the load on system and process level
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: atop
+  binnames:
+    - atop
+  visiblename: atop
+  version: 2.12.1
+  origversion: 2.12.1-1.fc42
+  status: outdated
   summary: An advanced interactive monitor to view the load on system and process level
   licenses:
     - GPL-2.0-or-later
@@ -856,6 +867,17 @@
   origversion: null
   status: newest
   summary: Linux performance monitoring console
+- repo: nix_stable_25_11
+  srcname: atop
+  visiblename: atop
+  version: 2.12.1
+  origversion: null
+  status: outdated
+  summary: Console system performance monitor
+  maintainers:
+    - 7c6f434c@mail.ru
+  licenses:
+    - GPL-2.0-or-later
 - repo: homebrew
   srcname: atop
   visiblename: atop
@@ -1032,28 +1054,15 @@
     - 7c6f434c@mail.ru
   licenses:
     - GPL-2.0-or-later
-- repo: nix_stable_25_05
+- repo: pclinuxos
   srcname: atop
   visiblename: atop
-  version: 2.11.1
-  origversion: null
+  version: 1.27.3
+  origversion: 1.27.3-1pclos2015
   status: outdated
-  summary: Console system performance monitor
-  maintainers:
-    - 7c6f434c@mail.ru
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_25_11
-  srcname: atop
-  visiblename: atop
-  version: 2.12.1
-  origversion: null
-  status: outdated
-  summary: Console system performance monitor
-  maintainers:
-    - 7c6f434c@mail.ru
-  licenses:
-    - GPL-2.0-or-later
+  summary: AT Computing System and Process Monitor
+  categories:
+    - Text tools
 - repo: nix_stable_26_05
   srcname: atop
   visiblename: atop
@@ -1222,20 +1231,6 @@
   categories:
     - utility/misc
 - repo: pardus_21
-  subrepo: updates/main
-  srcname: atop
-  binnames:
-    - atop
-  visiblename: atop
-  version: 2.6.0
-  origversion: 2.6.0-2+deb11u1
-  status: outdated
-  maintainers:
-    - atop@packages.debian.org
-    - mh+debian-packages@zugschlus.de
-  categories:
-    - admin
-- repo: pardus_21
   subrepo: main
   srcname: atop
   binnames:
@@ -1243,6 +1238,20 @@
   visiblename: atop
   version: 2.6.0
   origversion: 2.6.0-2
+  status: outdated
+  maintainers:
+    - atop@packages.debian.org
+    - mh+debian-packages@zugschlus.de
+  categories:
+    - admin
+- repo: pardus_21
+  subrepo: updates/main
+  srcname: atop
+  binnames:
+    - atop
+  visiblename: atop
+  version: 2.6.0
+  origversion: 2.6.0-2+deb11u1
   status: outdated
   maintainers:
     - atop@packages.debian.org
@@ -1277,29 +1286,20 @@
     - mh+debian-packages@zugschlus.de
   categories:
     - admin
-- repo: pclinuxos
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: atop
+  binnames:
+    - atop
   visiblename: atop
-  version: 1.27.3
-  origversion: 1.27.3-1pclos2015
+  version: 2.6.0
+  origversion: 2.6.0-2
   status: outdated
-  summary: AT Computing System and Process Monitor
+  maintainers:
+    - atop@packages.debian.org
+    - mh+debian-packages@zugschlus.de
   categories:
-    - Text tools
-- repo: pld
-  srcname: atop
-  visiblename: atop
-  version: 2.13.0
-  origversion: 2.13.0-1
-  status: newest
-- repo: ptxdist
-  srcname: atop
-  visiblename: atop
-  version: 2.12.1
-  origversion: null
-  status: outdated
-  licenses:
-    - GPL-2.0-or-later
+    - admin
 - repo: pureos_landing
   subrepo: landing/main
   srcname: atop
@@ -1405,9 +1405,9 @@
 - repo: spack
   srcname: atop
   visiblename: atop
-  version: 2.5.0
+  version: 2.13.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - fallback-mnt-spack@repology
   licenses:
@@ -1612,12 +1612,3 @@
     - orphan@voidlinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: wikidata
-  srcname: Q4034550
-  visiblename: Atop
-  version: 2.13.0
-  origversion: null
-  status: newest
-  summary: free software
-  licenses:
-    - GNU General Public License
