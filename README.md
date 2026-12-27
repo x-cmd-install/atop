@@ -57,37 +57,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-27 | 0 | 0 | 1 | 2 | 0 | 4 |
-| 90d | 2026-09-27 | 0 | 0 | 2 | 3 | 0 | 7 |
-| last180d | 2026-06-29 | 1 | 13 | 5 | 7 | 0 | 35 |
-| 360d | 2025-12-31 | 1 | 21 | 18 | 12 | 1 | 67 |
-| last720d | 2025-01-05 | 4 | 27 | 19 | 34 | 4 | 151 |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-28 | 0 | 0 | 1 | 2 | 0 | 4 |
+| 90d | 2026-09-28 | 0 | 0 | 2 | 3 | 0 | 7 |
+| last180d | 2026-06-30 | 1 | 13 | 5 | 7 | 0 | 35 |
+| 360d | 2026-01-01 | 1 | 21 | 18 | 12 | 1 | 67 |
+| last720d | 2025-01-06 | 4 | 27 | 19 | 34 | 4 | 151 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [atop-2.13.0.tar.gz](https://github.com/Atoptool/atop/releases/download/v2.13.0/atop-2.13.0.tar.gz) | 346.3 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **125** distros on [repology.org](https://repology.org/project/atop). **41** are ✅ on the latest upstream release, **74** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.13.0` | ✅ latest |
-| Debian 14 | `2.13.0` | ✅ latest |
-| Debian 13 | `2.11.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.12.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.10.0` | ⚠️ outdated |
-| Arch | `2.13.0` | ✅ latest |
-| Homebrew | `2.13.0` | ✅ latest |
-| Fedora rawhide | `2.13.0` | ✅ latest |
-| Nix unstable | `2.13.0` | ✅ latest |
-| Void | `2.13.0` | ✅ latest |
-| Alpine edge | `2.13.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.13.0` | ✅ latest |
 
 ## Improve this data
 
@@ -98,4 +79,4 @@ Install metadata for atop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:55:28Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:47:37Z._
