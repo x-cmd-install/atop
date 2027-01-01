@@ -57,18 +57,37 @@ x install atop
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 2 | 0 | 2 |
-| 90d | 2026-10-02 | 0 | 0 | 1 | 3 | 0 | 7 |
-| last180d | 2026-07-04 | 1 | 3 | 2 | 7 | 0 | 25 |
-| 360d | 2026-01-05 | 1 | 21 | 18 | 11 | 1 | 64 |
-| last720d | 2025-01-10 | 4 | 27 | 19 | 34 | 4 | 151 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 2 | 0 | 2 |
+| 90d | 2026-10-03 | 0 | 0 | 1 | 3 | 0 | 7 |
+| last180d | 2026-07-05 | 1 | 3 | 2 | 7 | 0 | 25 |
+| 360d | 2026-01-06 | 1 | 21 | 18 | 11 | 1 | 64 |
+| last720d | 2025-01-11 | 4 | 27 | 19 | 34 | 4 | 151 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [atop-2.13.0.tar.gz](https://github.com/Atoptool/atop/releases/download/v2.13.0/atop-2.13.0.tar.gz) | 346.3 KiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/atop) 上共有 **125** 个发行版报告此项目。**41** 个 ✅ 已是最新上游版本，**74** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.13.0` | ✅ latest |
+| Debian 14 | `2.13.0` | ✅ latest |
+| Debian 13 | `2.11.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.12.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.10.0` | ⚠️ outdated |
+| Arch | `2.13.0` | ✅ latest |
+| Homebrew | `2.13.0` | ✅ latest |
+| Fedora rawhide | `2.13.0` | ✅ latest |
+| Nix unstable | `2.13.0` | ✅ latest |
+| Void | `2.13.0` | ✅ latest |
+| Alpine edge | `2.13.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.13.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -79,4 +98,4 @@ atop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:24:43Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:56:57Z._
