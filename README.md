@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,102 · **Forks**: 134 · **Open issues**: 199 · **Contributors**: 35
+- **Stars**: 1,104 · **Forks**: 134 · **Open issues**: 199 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -57,37 +57,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 2 | 0 | 2 |
-| 90d | 2026-10-03 | 0 | 0 | 1 | 3 | 0 | 7 |
-| last180d | 2026-07-05 | 1 | 3 | 2 | 7 | 0 | 25 |
-| 360d | 2026-01-06 | 1 | 21 | 18 | 11 | 1 | 64 |
-| last720d | 2025-01-11 | 4 | 27 | 19 | 34 | 4 | 151 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 2 | 0 | 2 |
+| 90d | 2026-10-04 | 0 | 0 | 1 | 2 | 0 | 7 |
+| last180d | 2026-07-06 | 1 | 3 | 2 | 7 | 0 | 25 |
+| 360d | 2026-01-07 | 1 | 21 | 18 | 11 | 1 | 64 |
+| last720d | 2025-01-12 | 4 | 27 | 19 | 34 | 4 | 151 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [atop-2.13.0.tar.gz](https://github.com/Atoptool/atop/releases/download/v2.13.0/atop-2.13.0.tar.gz) | 346.3 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **125** distros on [repology.org](https://repology.org/project/atop). **41** are ✅ on the latest upstream release, **74** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.13.0` | ✅ latest |
-| Debian 14 | `2.13.0` | ✅ latest |
-| Debian 13 | `2.11.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.12.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.10.0` | ⚠️ outdated |
-| Arch | `2.13.0` | ✅ latest |
-| Homebrew | `2.13.0` | ✅ latest |
-| Fedora rawhide | `2.13.0` | ✅ latest |
-| Nix unstable | `2.13.0` | ✅ latest |
-| Void | `2.13.0` | ✅ latest |
-| Alpine edge | `2.13.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.13.0` | ✅ latest |
 
 ## Improve this data
 
@@ -98,4 +79,4 @@ Install metadata for atop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:56:57Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:20:21Z._
